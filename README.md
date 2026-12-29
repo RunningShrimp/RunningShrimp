@@ -6,7 +6,7 @@
 
 | 仓库 | 项目简介 | 快速入口 |
 | --- | --- | --- |
-| [UTinyCompiler](https://github.com/RunningShrimp/UTinyCompiler) | 用 Rust 实现的多语言编译器，支持源码检查、原生构建和诊断。 | [编译器文档](https://github.com/RunningShrimp/UTinyCompiler/blob/main/docs/README.md) |
+| [UTinyCompiler](https://github.com/RunningShrimp/UTinyCompiler) | 用 Rust 实现的多语言编译器，支持源码检查、原生构建和诊断。 | [编译器文档](https://github.com/RunningShrimp/UTinyCompiler/blob/main/docs/specs/README.md) |
 | [ggo](https://github.com/RunningShrimp/ggo) | 基于 Go 标准库的 Web 框架，把路由、参数绑定和校验组合起来。 | [接口示例](https://github.com/RunningShrimp/ggo/tree/main/examples) |
 | [ui-framework](https://github.com/RunningShrimp/ui-framework) | FormaUI 跨平台 UI 框架，可用 Rust 或 TypeScript 编写界面。 | [界面示例](https://github.com/RunningShrimp/ui-framework/tree/main/examples) |
 | [UTinyMP](https://github.com/RunningShrimp/UTinyMP) | ftflow 根据训练目标和数据生成独立的微调工程，支持本地和远程执行。 | [训练示例](https://github.com/RunningShrimp/UTinyMP/tree/main/examples) |
